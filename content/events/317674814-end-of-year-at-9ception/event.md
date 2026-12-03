@@ -1,6 +1,6 @@
 ---
 title: End of Year at 9ception
-dateTime: 2026-12-04 19:30
+dateTime: 2026-12-17 19:30
 duration: 150
 cover: ./397147.webp
 topics:
@@ -13,7 +13,12 @@ meetupId: 317674814
 group: 15632202
 venue: 4
 howToFindUs: Take the elevator to the 8th floor.
-links: {}
+links:
+  connpass: https://oktech.connpass.com/event/415070/
+  discord: https://discord.com/events/1034792577293094972/1577942114656845915
+  facebook: https://www.facebook.com/events/1197539729269152
+  linkedIn: https://www.linkedin.com/events/7534145120867168256/
+  luma: https://luma.com/guyf2poq
 ---
 
 日本語は以下に
