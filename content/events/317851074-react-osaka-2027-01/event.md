@@ -13,7 +13,12 @@ meetupId: 317851074
 group: 15632202
 venue: 24529555
 howToFindUs: 阪急大阪のビシネスエレベーターを使ってスカイロビーまで進んで、35階までのエレベーターを使ってください。20時以降は入場できません。 Use the big business elevator to the sky lobby and then take the elevator to the 15F. Please note that you can't enter the venue after 8 PM.
-links: {}
+links:
+  connpass: https://react-osaka.connpass.com/event/416499/
+  discord: https://discord.com/events/1241576280978358422/1582837047394308176
+  facebook: https://fb.me/e/aUPSJWi6Y
+  linkedIn: https://www.linkedin.com/events/7539045284106895360
+  luma: https://luma.com/fnk97vea
 ---
 
 **React Osaka**React Osaka is a bi-lingual community for [React.js](http://React.js) users in Kansai supported by [OKTech](http://oktech.jp).We organize our events both in English and Japanese to invite a broader community to our events.React Osaka は関西の [React.js](http://React.js) ユーザーのための [OKTech](https://oktech.jp)に支えられているバイリンガルコミュニティです。より多くの人に参加していただくために、イベントを英語と日本語の両方で開催しています。

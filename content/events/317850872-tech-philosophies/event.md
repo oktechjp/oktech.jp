@@ -13,7 +13,12 @@ meetupId: 317850872
 group: 15632202
 venue: 27553394
 howToFindUs: 1. Go to Grand Front NORTH Tower in the 1F(!). In the big space, behind Tully's go to Tower C (business area) and enter the Elevator to 16F. From there, go towards the end of the hall.
-links: {}
+links:
+  connpass: https://connpass.com/event/416500
+  discord: https://discord.com/events/1034792577293094972/1582837560101834914
+  facebook: https://fb.me/e/ce3RlR8TC
+  linkedIn: https://www.linkedin.com/events/7539046375406252033
+  luma: https://luma.com/auntnbpu
 ---
 
 日本語は以下に
